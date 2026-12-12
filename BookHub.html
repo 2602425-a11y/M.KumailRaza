@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>BookHub - Discover Your Next Great Read</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans&family=Playfair+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="BookHub.css">
+</head>
+    <body>
+<header class="navbar">
+    <div class="container nav-container">
+       <a href="#" class="logo">
+            <i class="fa-solid fa-book-open"></i>
+            <span>BookHub</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#books">Books</a>
+            <a href="#categories">Categories</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span>Cart (0)</span>
+        </button>
+    </div>
+
+</header><section class = "hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1>Discover Your Next <span class="highlight">Great Read</span></h1>
+        <p>A wide collection of books in fiction, technology, business, education and more — all in one place.</p>
+        <a href="#books" class="btn-primary">
+          Explore Books <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-visual">
+        <div class="book-stack">
+          <div class="stack-book book-top"></div>
+          <div class="stack-book book-mid"></div>
+          <div class="stack-book book-bot"></div>
+        </div>
+      </div>
+    </div>
+</section>
+<section id = "categories" class = "categories-section">
+<div class = "container">
+    <h2 class = "section-title">Browse Categories</h2>
+    <div class = "categories-grid">
+        <a href = "#" class = "category-card cat-fiction">
+            <i class = "fa-solid fa-book-open"></i>
+            <span>Fiction</span>
+        </a>
+        <a href = "#" class = "category-card cat-tech">
+            <i class = "fa-solid fa-laptop-code"></i>
+            <span>Technology</span>
+        </a>
+        <a href="#" class="category-card cat-business">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Business</span>
+        </a>
+        <a href="#" class="category-card cat-education">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>Education</span>
+        </a>
+
+    </div>
+</div>
+</section>
+<section id = "books" class = "featured-section">
+    <div class="container">
+      <h2 class="section-title">Featured Books</h2>
+      <div class="books-grid">
+
+        <!-- Book 1 -->
+        <div class="book-card">
+          <div class="book-cover cover-forest">
+            <div class="cover-title">The<br>Quiet<br>Forest</div>
+            <div class="cover-sub">A Novel</div>
+          </div>
+          <div class="book-info">
+            <h3>The Quiet Forest</h3>
+            <p class="author">by Emily Carter</p>
+            <p class="price">PKR 1,490</p>
+            <button class="btn-cart">
+              <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Book 2 -->
+        <div class="book-card">
+          <div class="book-cover cover-code">
+            <div class="cover-title">Learn to<br>Code</div>
+            <div class="code-badge">&lt;/&gt;</div>
+            <div class="cover-sub">A Practical Guide<br>for Beginners</div>
+          </div>
+          <div class="book-info">
+            <h3>Learn to Code</h3>
+            <p class="author">by James Miller</p>
+            <p class="price">PKR 1,990</p>
+            <button class="btn-cart">
+              <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="book-card">
+          <div class="book-cover cover-business">
+            <div class="cover-title">Business<br>Basics</div>
+            <div class="chart-bars">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="cover-sub">Principles for<br>Real-World Success</div>
+          </div>
+          <div class="book-info">
+            <h3>Business Basics</h3>
+            <p class="author">by Laura Smith</p>
+            <p class="price">PKR 2,190</p>
+            <button class="btn-cart">
+              <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+        <!-- Book 4 -->
+        <div class="book-card">
+          <div class="book-cover cover-learning">
+            <div class="cover-title">The<br>Art of<br>Learning</div>
+            <div class="learning-art">🌱</div>
+          </div>
+          <div class="book-info">
+            <h3>The Art of Learning</h3>
+            <p class="author">by Daniel Brooks</p>
+            <p class="price">PKR 1,690</p>
+            <button class="btn-cart">
+              <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+</section>
+<footer id = "contact" class = "footer" > 
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <a href="#" class="footer-logo">
+          <i class="fa-solid fa-book-open"></i>
+          <span>BookHub</span>
+        </a>
+        <p>Your one-stop online bookstore for fiction, technology, business and education.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Useful Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#books">Books</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope"></i> support@bookhub.com</li>
+          <li><i class="fa-solid fa-phone"></i> +92 51 1234567</li>
+          <li><i class="fa-solid fa-location-dot"></i> Islamabad, Pakistan</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 BookHub. All Rights Reserved.</p>
+    </div>
+
+</footer>
+    </body>
+</html>
